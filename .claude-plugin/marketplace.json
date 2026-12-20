@@ -8,7 +8,7 @@
     {
       "name": "angoschool",
       "description": "Liga o Claude ao AngoSchool, para as escolas: secretaria, área pedagógica, professores, finanças, alunos e encarregados. Entra-se com a conta do AngoSchool; o Claude vê e faz só o que essa conta pode.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": {
         "name": "Luzingu"
       },
@@ -18,7 +18,7 @@
     {
       "name": "angoschool-report",
       "description": "Liga o Claude ao AngoSchool Report, para as direcções municipais e provinciais e os gabinetes de educação: escolas da jurisdição, agentes, estatística e processos. Entra-se com a conta do AngoSchool Report; o Claude vê e faz só o que essa conta pode.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": {
         "name": "Luzingu"
       },
