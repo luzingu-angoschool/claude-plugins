@@ -2,6 +2,8 @@
 
 Liga o Claude ao AngoSchool, para as escolas: secretaria, área pedagógica, professores, finanças, alunos e encarregados. Entra-se com a conta do AngoSchool; o Claude vê e faz só o que essa conta pode.
 
+Os dados dos alunos, muitos deles menores, vêm dos registos da própria escola e servem só para responder ao que a pessoa ligada pede ao Claude. Só os vê quem já tem acesso a eles no AngoSchool, com as permissões da sua conta.
+
 ## Instalar
 
 - **Claude (claude.ai, Desktop, Cowork)**: Definições → Conectores → «Adicionar conector personalizado» com o endereço
@@ -21,6 +23,7 @@ tiver a confirmação em dois passos). A senha não é guardada. Para retirar o 
   - `quem_sou` — a conta ligada: nome, sistema, instituição e perfil.
   - `listar_menus` — as áreas e os menus que a conta pode abrir, já filtrados pelos acessos dela.
   - `abrir_menu` — as rotas da API que o ecrã de um menu usa e a documentação desse ecrã.
+  - `ler_guia` — como o Sistema funciona num assunto (estatística, mapas, inquéritos…), escrito a partir do código.
   - `procurar_rotas` — procura, nas rotas que a conta pode chamar, por palavras do caminho ou da acção.
   - `consultar_api` — lê dados pela API (pedidos GET): listas, fichas, relatórios em PDF/Excel.
   - `gravar_api` — cria ou altera dados pela API (POST/PUT); o Claude pede confirmação antes. **Altera dados.**

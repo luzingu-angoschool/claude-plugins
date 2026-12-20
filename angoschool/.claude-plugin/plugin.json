@@ -1,7 +1,7 @@
 {
   "name": "angoschool",
   "displayName": "AngoSchool",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "Liga o Claude ao AngoSchool, para as escolas: secretaria, área pedagógica, professores, finanças, alunos e encarregados. Entra-se com a conta do AngoSchool; o Claude vê e faz só o que essa conta pode.",
   "author": {
     "name": "Luzingu"
@@ -19,5 +19,7 @@
     "propinas"
   ],
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://angoschool.com/privacidade/"
+  "privacyPolicyUrl": "https://angoschool.com/privacidade/",
+  "supportUrl": "mailto:tech@angoschool.com",
+  "documentationUrl": "https://angoschool.com/mcp-claude/documentacao"
 }
