@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "angoschool": {
+      "type": "http",
+      "url": "https://angoschool.com/mcp-claude/angoschool/mcp"
+    }
+  }
+}

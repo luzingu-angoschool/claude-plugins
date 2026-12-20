@@ -1,0 +1,18 @@
+{
+  "name": "angoschool-report",
+  "displayName": "AngoSchool Report",
+  "version": "1.0.0",
+  "description": "Liga o Claude ao AngoSchool Report, para as direcções municipais e provinciais e os gabinetes de educação: escolas da jurisdição, agentes, estatística e processos. Entra-se com a conta do AngoSchool Report; o Claude vê e faz só o que essa conta pode.",
+  "author": {
+    "name": "Luzingu"
+  },
+  "homepage": "https://angoschool.com",
+  "keywords": [
+    "educacao",
+    "direccao-municipal",
+    "angola",
+    "estatistica",
+    "agentes",
+    "processos"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "angoschool",
+  "displayName": "AngoSchool",
+  "version": "1.0.0",
+  "description": "Liga o Claude ao AngoSchool, para as escolas: secretaria, área pedagógica, professores, finanças, alunos e encarregados. Entra-se com a conta do AngoSchool; o Claude vê e faz só o que essa conta pode.",
+  "author": {
+    "name": "Luzingu"
+  },
+  "homepage": "https://angoschool.com",
+  "keywords": [
+    "escola",
+    "gestao-escolar",
+    "angola",
+    "matriculas",
+    "notas",
+    "pautas",
+    "propinas"
+  ]
+}
