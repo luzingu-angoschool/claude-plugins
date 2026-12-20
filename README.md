@@ -4,8 +4,8 @@ Dois plugins, um por produto:
 
 | Plugin | Para quem | Conector |
 |---|---|---|
-| `angoschool` | escolas | https://angoschool.com/mcp-claude/angoschool/mcp |
-| `angoschool-report` | direcções municipais e provinciais, gabinetes | https://angoschool.com/mcp-claude/report/mcp |
+| `angoschool` | as escolas: secretaria, área pedagógica, professores, finanças, alunos e encarregados | https://angoschool.com/mcp-claude/angoschool/mcp |
+| `angoschool-report` | as direcções municipais e provinciais e os gabinetes de educação: escolas da jurisdição, agentes, estatística e processos | https://angoschool.com/mcp-claude/report/mcp |
 
 ## Instalar no Claude Code
 
