@@ -22,10 +22,10 @@ tiver a confirmação em dois passos). A senha não é guardada. Para retirar o 
 - Conector `angoschool` (https://angoschool.com/mcp-claude/angoschool/mcp), com as ferramentas:
   - `quem_sou` — a conta ligada: nome, sistema, instituição e perfil.
   - `listar_menus` — as áreas e os menus que a conta pode abrir, já filtrados pelos acessos dela.
-  - `abrir_menu` — as rotas da API que o ecrã de um menu usa e a documentação desse ecrã.
-  - `ler_guia` — como o Sistema funciona num assunto (estatística, mapas, inquéritos…), escrito a partir do código.
+  - `abrir_menu` — as rotas da API que o ecrã de um menu usa e a explicação desse ecrã.
+  - `ler_guia` — como o Sistema funciona num assunto (estatística, mapas, inquéritos…), passo a passo.
   - `procurar_rotas` — procura, nas rotas que a conta pode chamar, por palavras do caminho ou da acção.
-  - `consultar_api` — lê dados pela API (pedidos GET): listas, fichas, relatórios em PDF/Excel.
+  - `consultar_api` — lê dados pela API: listas, fichas, estatística agrupada, relatórios em PDF/Excel.
   - `gravar_api` — cria ou altera dados pela API (POST/PUT); o Claude pede confirmação antes. **Altera dados.**
   - `eliminar_api` — elimina registos pela API (DELETE); o Claude pede confirmação antes. **Altera dados.**
 - Skill `trabalhar-no-angoschool` e o comando `/angoschool:inicio`.
